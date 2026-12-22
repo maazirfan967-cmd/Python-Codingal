@@ -19,7 +19,7 @@ pygame.init()
 screen = pygame.display.set_mode((screen_width,screen_height))
 pygame.display.set_caption("Space Invader")
 background = pygame.image.load("C:/Users/ersab/Downloads/space_game.png")
-pygame.transform.scale(background,(800,800))
+background = pygame.transform.scale(background, (800, 500))
 pygame.display.set_icon(background)
 player_img = pygame.image.load("C:/Users/ersab/Downloads/space_gun.png")
 player_img = pygame.transform.scale(player_img,(64,64))
@@ -52,7 +52,7 @@ text_x = 10
 text_y = 10
 game_overfont = pygame.font.Font("freesansbold.ttf",90)
 def show_score(x,y):
-    score = font.render("Score:",Score_value,True,(0,0,255))
+    score = font.render("Score:",Score_value,True,(255,255,255))
     screen.blit(score,(x,y))
 def Game_over_text():
     Finishing_text = game_overfont.render("Game Over",True,(0,0,255))
